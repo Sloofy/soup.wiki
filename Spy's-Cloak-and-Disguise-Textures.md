@@ -31,3 +31,7 @@ With the cloak texture, the goal is to have a team-coloured outline and a nearly
 5. Replace the background with a semi-dark grey. For SOUP, I used #c5c5c5.
 6. Lower the transparency of our character to ~5%.
 4. Export it, save it using VTFEdit as `class_[CLASSTEAM]_cloak.vtf`. If I were to make a RED Medic cloak texture, the texture's name would be `class_medicred_cloak.vtf`.
+
+***
+
+Once you have a class done, boot up the game in a private server with mods enabled and see if it works! If not, make adjustments where necessary.
