@@ -1,4 +1,12 @@
+## Prerequisites
+> * [Recommended] GIMP ([Website](https://www.gimp.org/))
+> * VTFEdit ([Archive](https://nemstools.github.io/pages/VTFLib-Download.html), [Valve Developer Wiki](https://developer.valvesoftware.com/wiki/VTFEdit))
+
+***
+
 The Spy is interesting, in that he has the power to turn invisible and disguise as anybody on the server, even his own teammates! To indicate that he's cloaked, the game uses a transition texture that's half-invisible (referred to as a "tint" or a "halfcloak"), and then a nearly transparent image of your class, featuring a team-coloured outline (referred to as a "cloak"). A normal texture is also used to indicate the usable space and for simulating depth.
+
+***
 
 ## Generating the normal map [^](https://github.com/Sloofy/soup/wiki/Spy's-Cloak-and-Disguise-Textures)
 We want a normal map because the shape of our class portrait is most likely different from Valve's art. It will then allow us to alter the silhouette for the rest of the steps. Imagine if we took a square shaped hole to fit a circle. We'd want to morph that hole so the circle fits.
