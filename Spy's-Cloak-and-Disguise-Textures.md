@@ -1,7 +1,7 @@
-The Spy is interesting, in that he has the power to turn invisible and disguise as anybody on the server, even his own teammates! To indicate that he's cloaked, the game uses a transition texture that's half-invisible, and then a nearly transparent image of your class, featuring a team-coloured outline. A normal texture is also used to indicate the usable space and for simulating depth.
+The Spy is interesting, in that he has the power to turn invisible and disguise as anybody on the server, even his own teammates! To indicate that he's cloaked, the game uses a transition texture that's half-invisible (referred to as a "tint" or a "halfcloak"), and then a nearly transparent image of your class, featuring a team-coloured outline (referred to as a "cloak"). A normal texture is also used to indicate the usable space and for simulating depth.
 
 ## Generating the normal map
-We want a normal map because the shape of our class portrait is most likely different from the one in-game. It will then allow us to alter the silhouette for the rest of the steps. Imagine if we took a square shaped hole to fit a circle. We'd want to morph that hole so the circle fits.
+We want a normal map because the shape of our class portrait is most likely different from Valve's art. It will then allow us to alter the silhouette for the rest of the steps. Imagine if we took a square shaped hole to fit a circle. We'd want to morph that hole so the circle fits.
 
 This map also dictates what should appear in a class. Anything not mapped out in the normal map will not appear in any of the cloaking textures.
 
@@ -23,7 +23,7 @@ Every class will have a transition texture for cloaking -- from this point refer
 1. Open your generic class portrait into your preferred program of choice.
 2. Reduce the transparency of the class portrait layer to around ~75%.
 3. In the background, fill it with white.
-4. Export it, save it using VTFEdit as `class_[CLASSTEAM]_tint.vtf`. If I were to make a BLU Soldier tint, the tint's name would be `class_soldierblue_tint.vtf`.
+4. Export it, save it using VTFEdit as `class_[CLASSTEAM]_tint.vtf`. If I were to make a BLU Soldier tint, the tint's name would be `class_soldierblue_tint.vtf`. As a careful reminder, the internal name used for the BLU team is **blue**, not **BLU**!
 
 **Example**
 
@@ -45,6 +45,18 @@ With the cloak texture, the goal is to have a team-coloured outline and a nearly
 **Example**
 
 ![RED Medic cloak example](https://i.imgur.com/7zPVbe7.png)
+
+## Let's actually test it out!
+Before we can (apologies on the viewbait), let's make sure that our files are appropriately placed. This should not be any different from where we placed our original class icons, but never that bad of an idea to check.
+
+Under `tf/custom/[YOURMOD]/materials/hud/`, we should have the following files (if we were doing Scout, for example. All other classes will follow a similar structure):
+* `class_scoutred.vtf`
+* `class_scoutred_tint.vtf`
+* `class_scoutred_cloak.vtf`
+* `class_scoutblue.vtf`
+* `class_scoutblue_tint.vtf`
+* `class_scoutblue_cloak.vtf`
+* `class_scout_normal.vtf`
 
 ***
 
