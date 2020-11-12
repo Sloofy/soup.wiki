@@ -36,7 +36,7 @@ With the cloak texture, the goal is to have a team-coloured outline and a nearly
 2. Using the **Fuzzy Select Tool** (Called the magic wand in other programs), select the areas outside of the class.
   * While it may seem like a decent idea to select even the tiniest gaps, a clean silhouette may be preferred. Experiment at your leisure.
 3. Once the selection is complete, invert the selection by navigating to **Select > Invert** or by hitting **CTRL+I**
-4. Go to **Edit > Stoke Selection**, and [use the appropriate team colour.](https://www.teamfortress.com/artwork.php) For the line width, this depends on your preference. For SOUP, I used a 13 pixel width. **(BEFORE SETTING THE OUTLINE, MAKE SURE TO HAVE IT ON ITS OWN SEPARATE LAYER)**
+4. Go to **Edit > Stoke Selection**, and [use the appropriate team colour.](https://www.teamfortress.com/artwork.php) For the line width, this depends on your preference. For SOUP, I used a 13 pixel width. **(BEFORE SETTING THE OUTLINE, MAKE SURE TO HAVE THIS STEP ON ITS OWN SEPARATE LAYER)**
   * Remember that the normal map we made earlier dictates the silhouette, so having the outline clip on the border of your image canvas is fine. The only part of the outline that will matter is what's inside the character silhouette, not out.
 5. Replace the background with a semi-dark grey. For SOUP, I used #c5c5c5.
 6. Lower the transparency of our character to ~5% (In-game, you can still make out a bit of the class you're disguised as, even when fully cloaked! This step is to add that detail).
