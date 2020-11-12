@@ -1,6 +1,6 @@
 The Spy is interesting, in that he has the power to turn invisible and disguise as anybody on the server, even his own teammates! To indicate that he's cloaked, the game uses a transition texture that's half-invisible (referred to as a "tint" or a "halfcloak"), and then a nearly transparent image of your class, featuring a team-coloured outline (referred to as a "cloak"). A normal texture is also used to indicate the usable space and for simulating depth.
 
-## Generating the normal map
+## Generating the normal map [^](https://github.com/Sloofy/soup/wiki/Spy's-Cloak-and-Disguise-Textures)
 We want a normal map because the shape of our class portrait is most likely different from Valve's art. It will then allow us to alter the silhouette for the rest of the steps. Imagine if we took a square shaped hole to fit a circle. We'd want to morph that hole so the circle fits.
 
 This map also dictates what should appear in a class. Anything not mapped out in the normal map will not appear in any of the cloaking textures.
@@ -17,7 +17,7 @@ There are many ways to create a normal map, but the method here will be using GI
 
 **IMPORTANT:** Note that the same normal map is used for both teams. As such, do not make the mistake of specifying a team name inside the file name (ex. A Soldier normal map should be just `class_soldier_normal.vtf`, and Sniper's normal should be `class_sniper_normal.vtf`. This goes for every class).
 
-## Creating the transition texture (tint)
+## Creating the transition texture (tint) [^](https://github.com/Sloofy/soup/wiki/Spy's-Cloak-and-Disguise-Textures)
 Every class will have a transition texture for cloaking -- from this point referred to as a "tint". The tint is also easy to replicate the effect of.
 
 1. Open your generic class portrait into your preferred program of choice.
@@ -29,7 +29,7 @@ Every class will have a transition texture for cloaking -- from this point refer
 
 ![BLU Soldier tint example](https://i.imgur.com/aq9ljtO.png)
 
-## Creating the cloak texture
+## Creating the cloak texture [^](https://github.com/Sloofy/soup/wiki/Spy's-Cloak-and-Disguise-Textures)
 With the cloak texture, the goal is to have a team-coloured outline and a nearly transparent class portrait. Again, there are many ways to do this, but for this step we'll be using GIMP once more.
 
 1. Open your generic class portrait into GIMP.
@@ -46,7 +46,7 @@ With the cloak texture, the goal is to have a team-coloured outline and a nearly
 
 ![RED Medic cloak example](https://i.imgur.com/7zPVbe7.png)
 
-## Let's actually test it out!
+## Let's actually test it out! [^](https://github.com/Sloofy/soup/wiki/Spy's-Cloak-and-Disguise-Textures)
 Before we can (apologies on the viewbait), let's make sure that our files are appropriately placed. This should not be any different from where we placed our original class icons, but never that bad of an idea to check.
 
 Under `tf/custom/[YOURMOD]/materials/hud/`, we should have the following files (if we were doing Scout, for example. All other classes will follow a similar structure):
