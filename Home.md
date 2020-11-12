@@ -5,9 +5,10 @@ This wiki is sectioned off to give you a rundown on how to make your own SOUP-li
 This wiki is currently incomplete, but there currently exist a few resources ready for reading!
 
 * 1.1 Doing it Yourself
-  * 1.2 Completely removing the green screen (with style!)
-  * 1.3 Exporting out
-  * 1.4 [Spy's Cloak and Disguise Textures](https://github.com/Sloofy/soup/wiki/Spy's-Cloak-and-Disguise-Textures)
+  * 1.2 Doing it in SFM
+  * 1.3 Completely removing the green screen (with style!)
+  * 1.4 Exporting out
+  * 1.5 [Spy's Cloak and Disguise Textures](https://github.com/Sloofy/soup/wiki/Spy's-Cloak-and-Disguise-Textures)
 * 2.1 sv_pure and You!
 * 3.1 [Installation](https://github.com/Sloofy/soup/wiki/Installation)
   * 3.2 [Comparisons](https://github.com/Sloofy/soup/wiki/Comparisons)
