@@ -3,7 +3,7 @@ Despite what this mod may tell you, you can have all your hard work appear in Va
 Because you most likely have your own HUD that has its own preloading rules, steer carefully.
 
 ## Get the materials in place
-Firstly, let's talk importing our textures into the HUD we want. Normally, we would need to drop in Valve Material Files (.vmts), not our Valve Texture Files (.vtfs). Inside those .vmts, we also need to change the directory of the requested textures. It's a tedious process for every single class. Fortunately, [you can download the contents of this repo and use it as a base so you don't need to do that work.](https://github.com/Sloofy/class-vmts)
+Firstly, let's talk importing our textures into the HUD we want. Normally, we would need to drop in Valve Material Files (.vmts), and mess with those. Inside those .vmts, we also need to change the directory of the requested textures. It's a tedious process for every single class. Fortunately, [you can download the contents of this repo and use it as a base so you don't need to do that work.](https://github.com/Sloofy/class-vmts)
 
 1. Begin by navigating to `tf/custom/`. Make a folder with whatever the HUD's name is going to be. This could be something as simple as `[YOURMOD]-hud-ver`. But seriously, this can be anything.
 2. Using the repo as a base, drop in the `materials` folder and `resource` folder into your HUD.
