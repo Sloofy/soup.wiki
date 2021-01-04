@@ -128,9 +128,13 @@ In order to circumvent the sv_pure 1 restrictions, using your textures as a HUD 
 * class_spyred_cloak.vmt 
 * class_spyred_halfcloak.vmt 
 
-## hudplayerclass.res
+### hudplayerclass.res
 **Folder**: `resource/ui/`
 * hudplayerclass.res
 
-### File Directory (Team Fortress 2 Classic mod)
+## File Directory (Team Fortress 2 Classic mod)
 TF2C features a new class and two new teams. This directory refers to much of the above, but below is only the new files that you may want to concern yourself with.
+
+### Class Portraits and Scoreboard Class images (TF2C)
+
+### Class Selection Screen images (TF2C)
