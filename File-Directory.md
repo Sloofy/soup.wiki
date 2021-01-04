@@ -67,4 +67,9 @@ You may want to begin to be familiar with what files should be conventionally na
 * class_spyred_tint.vtf
 * class_spyred.vtf
 
+## Class Selection Screen images
+
 ## File Directories (HUD)
+In order to circumvent the sv_pure 1 restrictions, using your textures as a HUD is preferable. More information in [the relevant guide](https://github.com/Sloofy/soup/wiki/sv_pure-1-and-You).
+### .vmt
+
