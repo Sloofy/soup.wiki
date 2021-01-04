@@ -49,3 +49,31 @@ You may want to begin to be familiar with what files should be conventionally na
 * class_pyrored_cloak.vtf
 * class_pyrored_tint.vtf
 * class_pyrored.vtf
+* class_scout_normal.vtf
+* class scoutblue_cloak.vtf
+* class_scoutblue_tint.vtf
+* class_scoutblue.vtf
+* class_scoutred_cloak.vtf
+* class_scoutred_tint.vtf
+* class_scoutred.vtf
+* class_sniper_normal.vtf
+* class sniperblue_cloak.vtf
+* class_sniperblue_tint.vtf
+* class_sniperblue.vtf
+* class_sniperred_cloak.vtf
+* class_sniperred_tint.vtf
+* class_sniperred.vtf
+* class_soldier_normal.vtf
+* class soldierblue_cloak.vtf
+* class_soldierblue_tint.vtf
+* class_soldierblue.vtf
+* class_soldierred_cloak.vtf
+* class_soldierred_tint.vtf
+* class_soldierred.vtf
+* class_spy_normal.vtf
+* class spyblue_cloak.vtf
+* class_spyblue_tint.vtf
+* class_spyblue.vtf
+* class_spyred_cloak.vtf
+* class_spyred_tint.vtf
+* class_spyred.vtf
