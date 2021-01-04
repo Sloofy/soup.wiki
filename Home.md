@@ -4,7 +4,7 @@ This wiki is sectioned off to give you a rundown on how to make your own SOUP-li
 
 This wiki is currently incomplete, but there currently exist a few resources ready for reading!
 
-* 1.1 Doing it Yourself
+* 1.1 General Guidelines / File Directories
   * 1.2 Doing it in SFM
   * 1.3 Completely removing the green screen (with style!)
   * 1.4 Exporting out
