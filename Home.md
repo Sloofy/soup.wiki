@@ -6,7 +6,7 @@ This wiki is currently incomplete, but there currently exist a few resources rea
 
 * 1.1 General Guidelines / File Directories
   * 1.2 Doing it in SFM
-  * 1.3 Completely removing the green screen (with style!)
+  * 1.3 Completely removing the green screen
   * 1.4 Exporting out
   * 1.5 [Spy's Cloak and Disguise Textures](https://github.com/Sloofy/soup/wiki/Spy's-Cloak-and-Disguise-Textures)
 * 2.1 sv_pure and You!
