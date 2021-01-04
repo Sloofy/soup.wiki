@@ -70,6 +70,61 @@ You may want to begin to be familiar with what files should be conventionally na
 ## Class Selection Screen images
 
 ## File Directories (HUD)
-In order to circumvent the sv_pure 1 restrictions, using your textures as a HUD is preferable. More information in [the relevant guide](https://github.com/Sloofy/soup/wiki/sv_pure-1-and-You).
-### .vmt
+In order to circumvent the sv_pure 1 restrictions, using your textures as a HUD is preferable. More information in [the relevant guide](https://github.com/Sloofy/soup/wiki/sv_pure-1-and-You). Also check out the [original repository](https://github.com/Sloofy/class-vmts) if you want to use these with all the settings setup!
+### .vmts
+**Folder:** `/materials/vgui/`
+* class_demoblue.vmt 
+* class_demoblue_cloak.vmt 
+* class_demoblue_halfcloak.vmt 
+* class_demored.vmt 
+* class_demored_cloak.vmt 
+* class_demored_halfcloak.vmt 
+* class_engiblue.vmt 
+* class_engiblue_cloak.vmt 
+* class_engiblue_halfcloak.vmt 
+* class_engired.vmt 
+* class_engired_cloak.vmt 
+* class_engired_halfcloak.vmt 
+* class_heavyblue.vmt 
+* class_heavyblue_cloak.vmt 
+* class_heavyblue_halfcloak.vmt 
+* class_heavyred.vmt 
+* class_heavyred_cloak.vmt 
+* class_heavyred_halfcloak.vmt 
+* class_medicblue.vmt 
+* class_medicblue_cloak.vmt 
+* class_medicblue_halfcloak.vmt 
+* class_medicred.vmt 
+* class_medicred_cloak.vmt 
+* class_medicred_halfcloak.vmt 
+* class_pyroblue.vmt 
+* class_pyroblue_cloak.vmt 
+* class_pyroblue_halfcloak.vmt 
+* class_pyrored.vmt 
+* class_pyrored_cloak.vmt 
+* class_pyrored_halfcloak.vmt 
+* class_scoutblue.vmt 
+* class_scoutblue_cloak.vmt 
+* class_scoutblue_halfcloak.vmt 
+* class_scoutred.vmt 
+* class_scoutred_cloak.vmt 
+* class_scoutred_halfcloak.vmt 
+* class_sniperblue.vmt 
+* class_sniperblue_cloak.vmt 
+* class_sniperblue_halfcloak.vmt 
+* class_sniperred.vmt 
+* class_sniperred_cloak.vmt 
+* class_sniperred_halfcloak.vmt 
+* class_soldierblue.vmt 
+* class_soldierblue_cloak.vmt 
+* class_soldierblue_halfcloak.vmt 
+* class_soldierred.vmt 
+* class_soldierred_cloak.vmt 
+* class_soldierred_halfcloak.vmt 
+* class_spyblue.vmt 
+* class_spyblue_cloak.vmt 
+* class_spyblue_halfcloak.vmt 
+* class_spyred.vmt 
+* class_spyred_cloak.vmt 
+* class_spyred_halfcloak.vmt 
 
