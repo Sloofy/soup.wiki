@@ -128,3 +128,6 @@ In order to circumvent the sv_pure 1 restrictions, using your textures as a HUD 
 * class_spyred_cloak.vmt 
 * class_spyred_halfcloak.vmt 
 
+## hudplayerclass.res
+**Folder: `resource/ui/`
+* hudplayerclass.res
