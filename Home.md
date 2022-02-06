@@ -12,5 +12,4 @@ This wiki is currently incomplete, but there currently exist a few resources rea
   * 1.6 [Spy's Cloak and Disguise Textures](https://github.com/Sloofy/soup/wiki/Spy's-Cloak-and-Disguise-Textures)
 * 2.1 sv_pure and You!
 * 3.1 [Installation](https://github.com/Sloofy/soup/wiki/Installation)
-  * 3.2 [Comparisons](https://github.com/Sloofy/soup/wiki/Comparisons)
 * 4.1 [Linux: Using VTFEdit under WINE](https://github.com/Sloofy/soup/wiki/Linux:-Using-VTFEdit-under-WINE)
