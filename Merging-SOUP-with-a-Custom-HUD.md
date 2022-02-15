@@ -8,6 +8,9 @@ The general guideline to this process is as follows, and this should apply to mo
 3. With SOUP, copy the **materials/** and **scripts/** folders and merge them into your custom HUD.
 4. That should be it.
 
+**NOTE**: You should have something that looks like this at the end if you're using ToonHUD
+![Example](https://images.gamebanana.com/img/ss/posts/620af62645067.jpg)
+
 # Potential issues
 Of course, there might be another issue that arises because of the scripts folder. I'll spare you the details for now, but SOUP takes advantage of a few scripts to better enhance the experience. For more popular HUDs, **scripts/chapterbackgrounds.txt** and **scripts/mod_textures.txt** might get used, and overwriting those files with SOUP's might cause breakage. In the former's case, this determines which main menu characters and backgrounds appear (a HUD such as [FlawHUD](https://github.com/CriticalFlaw/flawhud/blob/master/scripts/chapterbackgrounds.txt)). In the latter's case, the disguise kit's menu might be broken (this might effect [budhud](https://github.com/rbjaxter/budhud/blob/master/scripts/mod_textures.txt)). In the end, if you're seeing breakage with combining the two, the best course of action to take is to **not overwrite any script files using SOUP's own and instead use the HUD's own scripts**. 
 
