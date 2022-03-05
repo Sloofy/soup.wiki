@@ -12,7 +12,7 @@ The general guideline to this process is as follows, and this should apply to mo
 If you'd prefer to install SOUP within a HUD for organization's sake, here are the steps. Keep in mind that this is no longer necessary.
 1. [Download the latest art only install of SOUP](https://gamebanana.com/mods/download/26400).
 2. Install and setup your custom HUD. You should read whatever instructions are provided to you by the HUD developer.
-3. With SOUP, copy the **materials/** and **scripts/** folders and merge them into your custom HUD.
+3. With SOUP, copy the `materials/` and `scripts/` folders and merge them into your custom HUD.
 4. That should be it.
 
 **NOTE**: You should have something that looks like this at the end if you're using ToonHUD
