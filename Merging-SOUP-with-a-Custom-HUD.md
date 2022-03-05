@@ -31,6 +31,6 @@ In the former's case, this determines which main menu characters and backgrounds
 
 In the latter's case, the disguise kit's menu might be broken (this might effect [budhud](https://github.com/rbjaxter/budhud/blob/master/scripts/mod_textures.txt)). 
 
-### ‼️ In the end, if you're seeing breakage with combining the two, the best answer is to **remove SOUP's script files in scripts/**. ‼️
+### ‼️ In the end, if you're seeing breakage, the best answer is to **remove SOUP's script files in scripts/**. ‼️
 
 At worst, you'll lose BLU team and robot Engineer from the main menu, as well as high resolution class selection images. For the latter case, **you can use the customization module to remove the mod_textures.txt dependency.**
