@@ -5,12 +5,12 @@ The general guideline to this process is as follows, and this should apply to mo
 # Getting Started
 ## SOUP + Custom HUD
 **Starting with SOUP v1.8.1**, you can install a custom HUD and SOUP together without merging at all.
-1. [Download the latest art only install of SOUP](https://gamebanana.com/mods/download/26400).
+1. [Download the latest version of SOUP](https://gamebanana.com/mods/download/26400).
 2. Install and setup your custom HUD. You should read whatever instructions are provided to you by the HUD developer.
 
 ## Merging SOUP art with a custom HUD
 If you'd prefer to install SOUP within a HUD for organization's sake, here are the steps. Keep in mind that this is no longer necessary.
-1. [Download the latest art only install of SOUP](https://gamebanana.com/mods/download/26400).
+1. [Download the latest version of SOUP](https://gamebanana.com/mods/download/26400).
 2. Install and setup your custom HUD. You should read whatever instructions are provided to you by the HUD developer.
 3. With SOUP, copy the `materials/` and `scripts/` folders and merge them into your custom HUD.
 4. That should be it.
@@ -24,13 +24,15 @@ There's a good chance your HUD uses a custom main menu background. I can't deny 
 
 ‼️ **ATTENTION** ‼️ In `materials/console/`, there are the main menu character renders in another folder titled `characters/`. While you may not want the backgrounds, you may want the characters. If that's the case, **copy the materials/console/characters/ folder into your custom HUD**.
 
-## Script issues (broken disguise kit or missing main menu renders)
-Of course, there might be another issue that arises because of the scripts folder. I'll spare you the details for now, but SOUP takes advantage of a few scripts to better enhance the experience. For more popular HUDs, **scripts/chapterbackgrounds.txt** and **scripts/mod_textures.txt** might get used, and overwriting those files with SOUP's might cause breakage. 
+## Broken Disguise Kit
+If you're seeing issues with your disguise kit, then it has to do with the file **scripts/mod_textures.txt**. SOUP uses textures that are twice as large as default TF2 for the class selection renders. That file tells the game to use the right dimensions. Other HUDs will load their own art this way, too (this might effect [budhud](https://github.com/rbjaxter/budhud/blob/master/scripts/mod_textures.txt)). You can fix this by removing the mod_textures.txt dependency from SOUP.
 
-In the former's case, this determines which main menu characters and backgrounds appear (a HUD such as [FlawHUD](https://github.com/CriticalFlaw/flawhud/blob/master/scripts/chapterbackgrounds.txt)). 
+1. Find the `Customization/` folder for SOUP (This comes with the .zip file you downloaded).
+2. Go inside the `Mod_textures-less/` folder.
+3. Copy the `materials/` folder.
+4. Go back into where SOUP is installed and paste the `materials/` folder so that it overwrites the same files.
+5. Go into SOUP's `scripts/` folder.
+6. Delete mod_textures.txt.
 
-In the latter's case, the disguise kit's menu might be broken (this might effect [budhud](https://github.com/rbjaxter/budhud/blob/master/scripts/mod_textures.txt)). 
-
-### ‼️ In the end, if you're seeing breakage, the best answer is to **remove SOUP's script files in scripts/**. ‼️
-
-At worst, you'll lose BLU team and robot Engineer from the main menu, as well as high resolution class selection images. For the latter case, **you can use the customization module to remove the mod_textures.txt dependency.**
+## Missing Main Menu Renders (BLU Team and Robot Engineer)
+This one is minor, but some HUDs will use **scripts/chapterbackgrounds.txt** for custom HUD backgrounds and might not recognize SOUP renders because of this (a HUD such as [FlawHUD](https://github.com/CriticalFlaw/flawhud/blob/master/scripts/chapterbackgrounds.txt)). Unless you know how to merge the two, you're better off removing the script from SOUP entirely.
