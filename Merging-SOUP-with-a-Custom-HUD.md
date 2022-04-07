@@ -10,9 +10,9 @@ The general guideline to this process is as follows, and this should apply to mo
 
 # Common Issues
 ## Removing SOUP backgrounds
-There's a good chance your HUD uses a custom main menu background. I can't deny it, they do look cool. But with the previously mentioned method, you'll be stuck with using SOUP's lame-ass stock recreations! If you prefer the look of your HUD's backgrounds, **remove the files in materials/console/**. 
+There's a good chance your HUD uses a custom main menu background. I can't deny it, they do look cool. But with the previously mentioned method, you'll be stuck with using SOUP's lame-ass stock recreations! If you prefer the look of your HUD's backgrounds, **remove the files in materials/console/ from SOUP**. 
 
-‼️ **ATTENTION** ‼️ In `materials/console/`, there are the main menu character renders in another folder titled `characters/`. While you may not want the backgrounds, you may want the characters. If that's the case, **copy the materials/console/characters/ folder into your custom HUD**.
+‼️ **ATTENTION** ‼️ In `materials/console/`, there's another folder named `characters/` that contains the character renders for the main menu. While you may not want the backgrounds, you may want the characters. If that's the case, **do not delete materials/console/characters/ from SOUP**.
 
 ## Broken Disguise Kit
 If you're seeing issues with your disguise kit, then it has to do with the file **scripts/mod_textures.txt**. SOUP uses textures that are twice as large as default TF2 for the class selection renders. That file tells the game to use the right dimensions. Other HUDs will load their own art this way, too (this might effect [budhud](https://github.com/rbjaxter/budhud/blob/master/scripts/mod_textures.txt)). You can fix this by removing the mod_textures.txt dependency from SOUP.
